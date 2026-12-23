@@ -1,5 +1,6 @@
 .hero-photo {
   position: relative;
+  isolation: isolate;
   justify-self: end;
   width: min(100%, 410px);
   aspect-ratio: 1;
@@ -16,6 +17,8 @@
   position: absolute;
   z-index: -1;
   inset: -10px;
+  width: auto;
+  height: auto;
   border: 1px solid var(--accent);
   border-radius: 50%;
   opacity: .45;

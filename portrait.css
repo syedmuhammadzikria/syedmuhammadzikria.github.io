@@ -1,0 +1,72 @@
+.hero-photo {
+  position: relative;
+  justify-self: end;
+  width: min(100%, 410px);
+  aspect-ratio: 1;
+  margin: 0;
+  padding: 0;
+  border: 2px solid var(--accent);
+  border-radius: 50%;
+  background: var(--surface);
+  box-shadow: 0 12px 42px var(--hero-glow);
+  animation: portrait-float 6s ease-in-out infinite;
+}
+
+.hero-photo::before {
+  position: absolute;
+  z-index: -1;
+  inset: -10px;
+  border: 1px solid var(--accent);
+  border-radius: 50%;
+  opacity: .45;
+  content: '';
+  animation: portrait-ring 5s ease-in-out infinite;
+}
+
+.hero-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  aspect-ratio: auto;
+  border: 4px solid var(--background);
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 38%;
+}
+
+.hero-photo figcaption {
+  right: 4px;
+  bottom: 4px;
+  left: 4px;
+  align-items: center;
+  padding: 3.4rem 1rem 1.4rem;
+  border-radius: 0 0 50% 50%;
+  background: linear-gradient(transparent, rgba(10, 14, 11, .82));
+  text-align: center;
+}
+
+.hero-photo figcaption strong { font-size: 1rem; }
+.hero-photo figcaption span { font-size: .78rem; }
+
+@keyframes portrait-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+@keyframes portrait-ring {
+  0%, 100% { transform: scale(1); opacity: .35; }
+  50% { transform: scale(1.035); opacity: .65; }
+}
+
+@media (max-width: 680px) {
+  .hero-photo {
+    grid-row: 1;
+    justify-self: center;
+    width: min(78vw, 340px);
+    margin: 0 auto 1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-photo, .hero-photo::before { animation: none; }
+}

@@ -1,14 +1,10 @@
-# syedmuhammadzikria.github.io
+# Syed Muhammad Zikria — Portfolio
 
-A lightweight personal portfolio published with GitHub Pages at **https://syedmuhammadzikria.github.io**.
+A responsive, two-page portfolio site published with GitHub Pages at **https://syedmuhammadzikria.github.io**.
 
-## Make it yours
+- `index.html` contains the profile, experience, education, expertise and certification sections.
+- `contact.html` is the dedicated contact page with email, phone, LinkedIn and GitHub links.
+- `styles.css` includes responsive layouts and the light/dark color themes.
+- `script.js` remembers the selected theme in the browser.
 
-1. Edit `index.html` to update your introduction, about section, project cards, and contact links.
-2. Edit `styles.css` to customize the colors, typography, and layout.
-3. Replace the starter project card with real work. Duplicate its `<article class="project-card">` block to feature more projects.
-4. Commit your changes to `main`; GitHub Pages will publish them automatically.
-
-## Publishing
-
-This is a static site with no build step. In the repository's **Settings → Pages**, select **Deploy from a branch**, choose `main` and `/(root)`, then save. The site may take a few minutes to become available after the first deployment.
+The site has no build step. To update it, edit the relevant files and commit to `main`; GitHub Pages publishes from the repository root. The theme switch follows the visitor's system preference by default and remembers their choice.

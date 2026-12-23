@@ -3,149 +3,126 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#111713">
-    <meta name="description" content="Syed Muhammad Zikria is a civil engineer and Geoengineering master's student focused on remote sensing, watershed management, hydrological modelling and flood risk.">
-    <title>Syed Muhammad Zikria — Geoengineering & Climate Resilience</title>
+    <meta name="theme-color" content="#111813">
+    <meta name="description" content="Syed Muhammad Zikria — civil engineer focused on remote sensing, watershed management, hydrology and climate resilience.">
+    <title>Syed Muhammad Zikria | Civil Engineer & Geoengineering</title>
     <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
-      <a class="wordmark" href="#home" aria-label="Syed Muhammad Zikria, home">SZ<span>.</span></a>
-      <nav aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Syed Muhammad Zikria, home"><span class="brand-mark">SZ</span><span class="brand-name">Syed Muhammad Zikria<small>CIVIL ENGINEER · GEOENGINEERING</small></span></a>
+      <nav class="main-nav" aria-label="Main navigation">
         <a href="#about">About</a>
         <a href="#experience">Experience</a>
         <a href="#education">Education</a>
-        <a href="#contact">Contact</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#certification">Certification</a>
       </nav>
-      <a class="header-link" href="https://www.linkedin.com/in/smzikria/" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+      <div class="header-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch to light mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 15.5A8.5 8.5 0 0 1 8.5 3.5 8.5 8.5 0 1 0 20.5 15.5Z"></path></svg>
+        </button>
+        <a class="contact-button" href="contact.html">Contact <span aria-hidden="true">↗</span></a>
+      </div>
     </header>
 
     <main id="main">
-      <section class="hero" id="home" aria-labelledby="hero-title">
-        <div class="hero-grid" aria-hidden="true"></div>
-        <div class="hero-content">
-          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Civil engineer · Geoengineering</p>
-          <h1 id="hero-title">Building resilience from <span>the ground up.</span></h1>
-          <p class="hero-copy">I'm Syed Muhammad Zikria — a civil engineer and Geoengineering master's student exploring how geospatial insight can help communities prepare for water and climate risks.</p>
-          <div class="hero-actions">
-            <a class="button" href="#experience">Explore my experience <span aria-hidden="true">↓</span></a>
-            <a class="text-link" href="https://www.linkedin.com/in/smzikria/" target="_blank" rel="noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> Based in Sesto Fiorentino, Italy</p>
+          <h1 id="hero-title">Engineering for a more <span>resilient world.</span></h1>
+          <p class="hero-intro">I’m Syed Muhammad Zikria, a civil engineer and Geoengineering graduate exploring how geospatial tools can help us understand water, land and climate risk.</p>
+          <div class="hero-tags" aria-label="Areas of focus"><span>Remote sensing</span><span>Watersheds</span><span>Flood risk</span><span>Climate resilience</span></div>
+          <a class="button button-primary" href="#experience">Explore my experience <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="map-orbit orbit-one"></div><div class="map-orbit orbit-two"></div><div class="map-orbit orbit-three"></div>
+          <div class="map-core"><span>FIELD NOTES</span><strong>01</strong><small>LAND · WATER · PEOPLE</small></div>
+          <span class="map-label map-label-top">WATER SYSTEMS</span><span class="map-label map-label-bottom">GEOSPATIAL INSIGHT</span>
+        </div>
+        <a class="scroll-cue" href="#about"><span></span> Scroll to explore</a>
+      </section>
+
+      <section class="content-section about-section" id="about" aria-labelledby="about-title">
+        <div class="section-kicker"><span>01</span><span>About</span></div>
+        <div class="section-body about-grid">
+          <h2 id="about-title">A civil engineer<br>looking at the <em>bigger picture.</em></h2>
+          <div>
+            <p class="lead">My work has taken me from construction sites and industrial facilities toward a broader question: how can better knowledge of our environment help us build for the future?</p>
+            <p class="body-copy">With a background in civil engineering and professional experience in construction supervision, infrastructure maintenance, quantity estimation and project coordination, I am now focused on geospatial and environmental applications. My academic interests include GIS, remote sensing, hydrological modelling and flood risk assessment.</p>
+            <p class="body-copy">I’m especially interested in watershed management, hydrological extremes, flood mitigation and climate-resilient communities—and in collaborating with people working toward more sustainable solutions.</p>
           </div>
         </div>
-        <div class="location-card"><span class="location-pin" aria-hidden="true">●</span><span>Sesto Fiorentino, Tuscany, Italy</span></div>
-        <div class="hero-index" aria-hidden="true">43°49' N<br>11°12' E</div>
-      </section>
-
-      <section class="intro section" id="about" aria-labelledby="about-title">
-        <div class="section-label"><span>01</span><span>About me</span></div>
-        <div class="intro-content">
-          <h2 id="about-title">Engineering today.<br><span>Resilience for tomorrow.</span></h2>
-          <p class="lead">I am a civil engineer and Master's graduate in Geoengineering at the University of Florence, Italy, with professional experience in construction supervision, infrastructure maintenance, quantity estimation and project coordination.</p>
-          <p class="body-copy">I am currently deepening my expertise in GIS, remote sensing, hydrological modelling and flood risk assessment through academic projects and research. My interests sit at the intersection of geospatial technologies, water resources and environmental engineering—with a focus on watershed management, hydrological extremes, flood mitigation and climate resilience.</p>
-          <div class="focus-list" aria-label="Areas of interest">
-            <span>Remote sensing</span><span>Watershed management</span><span>Hydrological modelling</span><span>Flood risk</span><span>Climate resilience</span><span>Urban resilience</span>
-          </div>
+        <div class="impact-strip" aria-label="Career highlights">
+          <article><strong>05<span>+</span></strong><p>construction projects supervised</p></article>
+          <article><strong>15<span>+</span></strong><p>technical reports and BOQs prepared</p></article>
+          <article><strong>10–15<span>%</span></strong><p>reduction in facility downtime</p></article>
         </div>
       </section>
 
-      <section class="highlights" aria-label="Career highlights">
-        <div class="highlight"><strong>5<span>+</span></strong><p>construction projects supervised</p></div>
-        <div class="highlight"><strong>$0.5<span>M</span></strong><p>project budgets managed</p></div>
-        <div class="highlight"><strong>10–15<span>%</span></strong><p>less facility downtime through maintenance</p></div>
-      </section>
-
-      <section class="section journey" id="experience" aria-labelledby="experience-title">
-        <div class="section-label"><span>02</span><span>Professional journey</span></div>
-        <div class="section-content">
-          <p class="eyebrow">Experience</p>
-          <h2 id="experience-title">On site, with purpose.</h2>
-          <p class="section-summary">Hands-on civil engineering across construction, industrial infrastructure and power projects.</p>
-          <div class="timeline">
-            <article class="timeline-card">
-              <div class="timeline-date">APR 2022 — NOV 2024<span>Karachi, Pakistan</span></div>
-              <div class="timeline-detail">
-                <p class="company">Integrated Engineering Services (INTEG)</p>
-                <h3>Civil Engineer</h3>
-                <ul>
-                  <li>Supervised 5+ construction projects with budgets up to $0.5M, maintaining quality and compliance with engineering specifications and safety standards.</li>
-                  <li>Prepared 15+ technical reports, BOQs and site records to strengthen project tracking and regulatory compliance.</li>
-                  <li>Coordinated clients, contractors and multidisciplinary teams of 10+ to keep projects on schedule and resolve site issues.</li>
-                </ul>
-              </div>
+      <section class="content-section experience-section" id="experience" aria-labelledby="experience-title">
+        <div class="section-kicker"><span>02</span><span>Experience</span></div>
+        <div class="section-body">
+          <div class="section-heading"><div><p class="eyebrow">Professional journey</p><h2 id="experience-title">Built on the ground.</h2></div><p class="section-aside">Civil engineering across construction, industrial infrastructure and power projects.</p></div>
+          <div class="experience-list">
+            <article class="experience-card">
+              <div class="experience-meta"><span>APR 2022 — NOV 2024</span><span>Karachi, Pakistan</span></div>
+              <div class="experience-detail"><p class="organization">Integrated Engineering Services (INTEG)</p><h3>Civil Engineer</h3><ul><li>Supervised 5+ construction projects with budgets up to $0.5M, maintaining quality and compliance with engineering specifications and safety standards.</li><li>Prepared 15+ technical reports, BOQs and site documentation to improve project tracking and regulatory compliance.</li><li>Coordinated clients, contractors and multidisciplinary teams of 10+ to maintain timelines and resolve on-site issues.</li></ul></div>
             </article>
-            <article class="timeline-card">
-              <div class="timeline-date">SEP 2020 — JAN 2022<span>Karachi, Pakistan</span></div>
-              <div class="timeline-detail">
-                <p class="company">Lucky Textile Mills Limited</p>
-                <h3>Site Civil Engineer</h3>
-                <ul>
-                  <li>Managed civil infrastructure operations and maintenance at industrial facilities, improving reliability and reducing downtime by 10–15%.</li>
-                  <li>Produced quantity estimates, BOQs, material take-offs and cost analyses to support efficient resource planning.</li>
-                  <li>Conducted concrete, soil and materials field testing to check quality against engineering standards.</li>
-                </ul>
-              </div>
+            <article class="experience-card">
+              <div class="experience-meta"><span>SEP 2020 — JAN 2022</span><span>Karachi, Pakistan</span></div>
+              <div class="experience-detail"><p class="organization">Lucky Textile Mills Limited</p><h3>Site Civil Engineer</h3><ul><li>Managed civil infrastructure operations and maintenance for textile facilities, improving reliability and reducing downtime by 10–15%.</li><li>Prepared quantity estimates, BOQs, material take-offs and cost analyses for resource planning.</li><li>Conducted concrete, soil and materials testing to evaluate performance and ensure compliance with engineering standards.</li></ul></div>
             </article>
-            <article class="timeline-card">
-              <div class="timeline-date">MAY 2019 — JAN 2020<span>Karachi, Pakistan</span></div>
-              <div class="timeline-detail">
-                <p class="company">SEPCOIII Electric Power Construction Co., Ltd.</p>
-                <h3>Site Civil Engineer</h3>
-                <ul>
-                  <li>Supervised construction execution across project locations, following engineering drawings and site safety standards.</li>
-                  <li>Performed 10+ monthly soil tests—including compaction, moisture content and field density—to support foundation design and quality assurance.</li>
-                  <li>Monitored concrete pours, slump tests, curing and mix compliance across multiple sites.</li>
-                </ul>
-              </div>
+            <article class="experience-card">
+              <div class="experience-meta"><span>MAY 2019 — JAN 2020</span><span>Karachi, Pakistan</span></div>
+              <div class="experience-detail"><p class="organization">SEPCOIII Electric Power Construction Co., Ltd.</p><h3>Site Civil Engineer</h3><ul><li>Supervised site execution across project locations in line with engineering drawings and safety standards.</li><li>Performed 10+ soil tests per month—including compaction, moisture content and field density—to support foundation design and quality assurance.</li><li>Monitored concrete pouring, slump tests, curing conditions and mix compliance across multiple sites.</li></ul></div>
             </article>
           </div>
         </div>
       </section>
 
-      <section class="section education" id="education" aria-labelledby="education-title">
-        <div class="section-label"><span>03</span><span>Education</span></div>
-        <div class="section-content">
-          <p class="eyebrow">Learning & research</p>
-          <h2 id="education-title">A foundation to build on.</h2>
-          <div class="education-grid">
-            <article class="education-card education-featured">
-              <span class="education-period">SEP 2024 — DEC 2026</span>
-              <h3>Master's degree, Geoengineering</h3>
-              <p>Università degli Studi di Firenze</p>
-              <span class="education-note">Florence, Italy</span>
-            </article>
-            <article class="education-card">
-              <span class="education-period">FEB 2022 — AUG 2024</span>
-              <h3>Master of Business Administration, Finance</h3>
-              <p>Iqra University</p>
-            </article>
-            <article class="education-card">
-              <span class="education-period">DEC 2014 — NOV 2018</span>
-              <h3>Bachelor's degree, Civil Engineering</h3>
-              <p>NED University of Engineering and Technology</p>
-            </article>
+      <section class="content-section education-section" id="education" aria-labelledby="education-title">
+        <div class="section-kicker"><span>03</span><span>Education</span></div>
+        <div class="section-body">
+          <div class="section-heading"><div><p class="eyebrow">Education</p><h2 id="education-title">Learning across disciplines.</h2></div><p class="section-aside">Engineering, geoscience and finance—different lenses on complex challenges.</p></div>
+          <div class="education-list">
+            <article class="education-card"><span class="education-year">2024 — 2026</span><div><h3>Master’s degree, Geoengineering</h3><p>Università degli Studi di Firenze</p></div><span class="education-index">01</span></article>
+            <article class="education-card"><span class="education-year">2022 — 2024</span><div><h3>Master of Business Administration, Finance</h3><p>Iqra University (Official)</p></div><span class="education-index">02</span></article>
+            <article class="education-card"><span class="education-year">2014 — 2018</span><div><h3>Bachelor’s degree, Civil Engineering</h3><p>NED University of Engineering and Technology</p></div><span class="education-index">03</span></article>
           </div>
         </div>
       </section>
 
-      <section class="contact section" id="contact" aria-labelledby="contact-title">
-        <div class="section-label"><span>04</span><span>Get in touch</span></div>
-        <div class="contact-content">
-          <p class="eyebrow">Research · Collaboration · Conversation</p>
-          <h2 id="contact-title">Let's work toward<br><span>a more resilient future.</span></h2>
-          <p class="section-summary">Always glad to exchange ideas and connect with people working on sustainable, climate-resilient solutions.</p>
-          <div class="contact-links">
-            <a class="button" href="https://www.linkedin.com/in/smzikria/" target="_blank" rel="noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
-            <a class="contact-phone" href="tel:+393382544324">+39 338 254 4324</a>
+      <section class="content-section expertise-section" id="expertise" aria-labelledby="expertise-title">
+        <div class="section-kicker"><span>04</span><span>Expertise</span></div>
+        <div class="section-body">
+          <div class="section-heading"><div><p class="eyebrow">Skills & interests</p><h2 id="expertise-title">Where I focus.</h2></div></div>
+          <div class="expertise-grid">
+            <article class="expertise-card"><span class="expertise-number">01 / TOOL</span><h3>Google Earth Engine</h3><p>Geospatial analysis and earth observation.</p></article>
+            <article class="expertise-card"><span class="expertise-number">02 / METHOD</span><h3>Remote sensing & GIS</h3><p>Studying landscapes and environmental change.</p></article>
+            <article class="expertise-card"><span class="expertise-number">03 / DOMAIN</span><h3>Water & watersheds</h3><p>Hydrological modelling and watershed management.</p></article>
+            <article class="expertise-card"><span class="expertise-number">04 / APPLICATION</span><h3>Flood & climate risk</h3><p>Flood risk assessment, mitigation and urban resilience.</p></article>
           </div>
         </div>
+      </section>
+
+      <section class="content-section certification-section" id="certification" aria-labelledby="certification-title">
+        <div class="section-kicker"><span>05</span><span>Certification</span></div>
+        <div class="section-body certification-card">
+          <div><p class="eyebrow">Training</p><h2 id="certification-title">Safety on site.</h2></div>
+          <div class="certificate-detail"><span class="certificate-icon" aria-hidden="true">✓</span><div><h3>Health and Safety Training Certificate for Workers</h3><p>D.Lgs. 81/08</p></div></div>
+        </div>
+      </section>
+
+      <section class="contact-banner" aria-labelledby="contact-banner-title">
+        <p class="eyebrow">Ideas, research, collaboration</p><h2 id="contact-banner-title">Let’s build a more<br><em>resilient future.</em></h2>
+        <a class="button button-light" href="contact.html">Get in touch <span aria-hidden="true">↗</span></a>
       </section>
     </main>
 
-    <footer class="site-footer">
-      <a class="wordmark" href="#home" aria-label="Back to top">SZ<span>.</span></a>
-      <p>Syed Muhammad Zikria <span>·</span> Civil Engineer & Geoengineering Master's student</p>
-      <a class="text-link" href="#home">Back to top ↑</a>
-    </footer>
+    <footer class="site-footer"><a class="brand" href="index.html" aria-label="Syed Muhammad Zikria, home"><span class="brand-mark">SZ</span></a><p>© <span class="current-year">2026</span> Syed Muhammad Zikria. All rights reserved.</p><div class="footer-links"><a href="contact.html">Contact</a><a href="https://www.linkedin.com/in/smzikria/" aria-label="LinkedIn profile">LinkedIn ↗</a></div></footer>
   </body>
 </html>
